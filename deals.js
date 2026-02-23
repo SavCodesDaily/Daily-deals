@@ -1,6 +1,42 @@
 // 1) EDIT ONLY THIS LIST DAILY:
 const deals = [
   {
+    date: "2026-02-23",
+    title: "Coffee Table",
+    price: 45,
+    was: 90,
+    code: "WB63B2SZ",
+    link: "https://amzn.to/4qTz2tl",
+    image: "https://m.media-amazon.com/images/I/71oymnGyKJL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    date: "2026-02-23",
+    title: "Magnetic Portable Charger",
+    price: 13,
+    was: 26,
+    code: "TLVNEQFY",
+    link: "https://amzn.to/4b6n2jt",
+    image: "https://m.media-amazon.com/images/I/81bVvtMyT6L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    date: "2026-02-23",
+    title: "Cat Bed for Desks",
+    price: 20,
+    was: 60,
+    code: "FEEYGZ4H",
+    link: "https://amzn.to/4ryxqq7",
+    image: "https://m.media-amazon.com/images/I/718Vgi1mDGL._AC_UF894,1000_QL80_.jpg"
+  },
+  {
+    date: "2026-02-23",
+    title: "3in1 Device Charger",
+    price: 18,
+    was: 36,
+    code: "8BCUGAKT",
+    link: "https://amzn.to/3ZVLmOL",
+    image: "https://m.media-amazon.com/images/I/71ZgNuW+IGL._AC_SL1500_.jpg"
+  },
+  {
     date: "2026-02-20",
     title: "LED Floor Lamp",
     price: 20,
