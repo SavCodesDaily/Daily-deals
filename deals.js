@@ -7,7 +7,7 @@ const deals = [
     was: 90,
     code: "WB63B2SZ",
     link: "https://amzn.to/4qTz2tl",
-    image: "https://m.media-amazon.com/images/I/71oymnGyKJL._AC_UF1000,1000_QL80_.jpg"
+    image: "https://m.media-amazon.com/images/I/81bVvtMyT6L._AC_UF1000,1000_QL80_.jpg"
   },
   {
     date: "2026-02-23",
@@ -16,7 +16,7 @@ const deals = [
     was: 26,
     code: "TLVNEQFY",
     link: "https://amzn.to/4b6n2jt",
-    image: "https://m.media-amazon.com/images/I/81bVvtMyT6L._AC_UF1000,1000_QL80_.jpg"
+    image: "https://m.media-amazon.com/images/I/71oymnGyKJL._AC_UF1000,1000_QL80_.jpg"
   },
   {
     date: "2026-02-23",
